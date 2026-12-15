@@ -1,0 +1,8 @@
+{
+  "applinks": {
+    "details": [{
+      "appIDs": ["7WY7PY7CH2.com.barisozcelik.supervole"],
+      "components": [{ "/": "/supervole/" }]
+    }]
+  }
+}
